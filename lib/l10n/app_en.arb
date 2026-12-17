@@ -1,0 +1,51 @@
+{
+  "@@locale": "en",
+
+  "appName": "Mandal Manager",
+
+  "dashboard": "Dashboard",
+
+  "settings": "Settings",
+
+  "reports": "Reports",
+
+  "summary": "Summary",
+
+  "logout": "Logout",
+
+  "about": "About",
+
+  "appearance": "Appearance",
+
+  "language": "Language",
+
+  "changePassword": "Change Password",
+
+  "mandalInformation": "Mandal Information",
+
+  "lightTheme": "Light Theme",
+
+  "darkTheme": "Dark Theme",
+
+  "systemTheme": "System Default",
+
+  "english": "English",
+
+  "marathi": "Marathi",
+
+  "save": "Save",
+
+  "cancel": "Cancel",
+
+  "updatePassword": "Update Password",
+
+  "donations": "Donations",
+
+  "expenses": "Expenses",
+
+  "collectionReport": "Collection Report",
+
+  "expenseReport": "Expense Report",
+
+  "financialReport": "Financial Report"
+}

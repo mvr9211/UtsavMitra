@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "719747933194",
+    "project_id": "mandal-manager-aba5f",
+    "storage_bucket": "mandal-manager-aba5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719747933194:android:a3cacf6c412ef524a0ebf3",
+        "android_client_info": {
+          "package_name": "com.example.mandal_manager"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "719747933194-ivoglb3pbn4rs0f8878kbci4e8p8ki5t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo1KtjvAJxMFCYncvMfPM-cN_JpeBrkXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "719747933194-ivoglb3pbn4rs0f8878kbci4e8p8ki5t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "719747933194-7406s62tq7r2s6j1vkjt89idvuu2jd3t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mandalManager"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719747933194:android:c17bef1a8a1f3ce6a0ebf3",
+        "android_client_info": {
+          "package_name": "com.manas.utsavmitra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "719747933194-ivoglb3pbn4rs0f8878kbci4e8p8ki5t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo1KtjvAJxMFCYncvMfPM-cN_JpeBrkXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "719747933194-ivoglb3pbn4rs0f8878kbci4e8p8ki5t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "719747933194-7406s62tq7r2s6j1vkjt89idvuu2jd3t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mandalManager"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

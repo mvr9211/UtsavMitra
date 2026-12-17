@@ -1,0 +1,51 @@
+{
+  "@@locale": "mr",
+
+  "appName": "मंडळ व्यवस्थापक",
+
+  "dashboard": "डॅशबोर्ड",
+
+  "settings": "सेटिंग्ज",
+
+  "reports": "अहवाल",
+
+  "summary": "सारांश",
+
+  "logout": "लॉगआउट",
+
+  "about": "माहिती",
+
+  "appearance": "थीम",
+
+  "language": "भाषा",
+
+  "changePassword": "पासवर्ड बदला",
+
+  "mandalInformation": "मंडळ माहिती",
+
+  "lightTheme": "लाईट थीम",
+
+  "darkTheme": "डार्क थीम",
+
+  "systemTheme": "सिस्टम थीम",
+
+  "english": "इंग्रजी",
+
+  "marathi": "मराठी",
+
+  "save": "जतन करा",
+
+  "cancel": "रद्द करा",
+
+  "updatePassword": "पासवर्ड बदला",
+
+  "donations": "देणग्या",
+
+  "expenses": "खर्च",
+
+  "collectionReport": "देणगी अहवाल",
+
+  "expenseReport": "खर्च अहवाल",
+
+  "financialReport": "आर्थिक अहवाल"
+}
